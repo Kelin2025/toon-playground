@@ -2,6 +2,8 @@
 
 A web application that converts JSON to TOON (Token-Oriented Object Notation) format, designed to reduce LLM token usage by 30-60% compared to standard JSON.
 
+🌐 **Live Demo:** [https://toon-playground.pages.dev](https://toon-playground.pages.dev)
+
 ## Features
 
 - Real-time JSON to TOON conversion
@@ -22,10 +24,18 @@ bun install
 Run the development server:
 
 ```bash
-bun --hot index.ts
+bun run dev
 ```
 
 Open your browser to [http://localhost:3001](http://localhost:3001)
+
+## Deployment
+
+Deploy to Cloudflare Pages:
+
+```bash
+bun run deploy
+```
 
 ## What is TOON?
 
