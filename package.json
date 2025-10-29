@@ -1,0 +1,22 @@
+{
+  "name": "toon-playground",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "build": "bun build.ts",
+    "deploy": "bun run build && wrangler pages deploy dist --project-name toon-playground --commit-dirty=true"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "wrangler": "^4.45.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@byjohann/toon": "^0.4.0",
+    "gpt-tokenizer": "^3.2.0"
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON to TOON Converter</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>JSON to TOON Converter</h1>
+      <p>Convert JSON to Token-Oriented Object Notation</p>
+    </header>
+
+    <div class="stats" id="stats">
+      <div class="stat-item">
+        <span class="stat-label">JSON Tokens:</span>
+        <span class="stat-value" id="jsonTokens">-</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">TOON Tokens:</span>
+        <span class="stat-value" id="toonTokens">-</span>
+      </div>
+      <div class="stat-item highlight">
+        <span class="stat-label">Compression:</span>
+        <span class="stat-value" id="compression">-</span>
+      </div>
+    </div>
+
+    <main>
+      <div class="panel">
+        <div class="panel-header">
+          <h2>JSON Input</h2>
+          <div class="options">
+            <label>
+              Delimiter:
+              <select id="delimiter">
+                <option value=",">Comma (,)</option>
+                <option value="\t">Tab (\t)</option>
+                <option value="|">Pipe (|)</option>
+              </select>
+            </label>
+            <label>
+              <input type="checkbox" id="lengthMarker">
+              Length Marker (#)
+            </label>
+          </div>
+        </div>
+        <textarea 
+          id="jsonInput" 
+          placeholder='{"users": [{"id": 1, "name": "Alice", "role": "admin"}, {"id": 2, "name": "Bob", "role": "user"}]}'
+        ></textarea>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>TOON Output</h2>
+          <button id="copyBtn" title="Copy to clipboard">Copy</button>
+        </div>
+        <textarea id="toonOutput" readonly></textarea>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        Learn more about TOON: 
+        <a href="https://github.com/johannschopplich/toon" target="_blank">github.com/johannschopplich/toon</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="module" src="./app.ts"></script>
+</body>
+</html>
